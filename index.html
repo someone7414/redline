@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Redline · CAD peer review for engineering students</title>
+<meta name="description" content="Post an STL, STEP or PDF drawing and get it reviewed by other engineering students. Comments pinned to the geometry, a four-point rubric, give one review to get one. 工程系學生的 CAD 互審平台。">
+<meta name="theme-color" content="#0a2141" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f6fc" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Redline · CAD peer review for engineering students">
+<meta property="og:description" content="Pin comments on 3D models and drawings. Review one, post one.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<script src="assets/config.js"></script>
+<script src="vendor/supabase.js"></script>
+<script type="module" src="assets/app.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Redline","description":"CAD peer review for engineering students: STL, STEP and PDF drawings with pinned comments and a review rubric.","inLanguage":["en","zh-TW"]}
+</script>
+</head>
+<body>
+<div id="chrome"></div>
+<main id="app">
+  <noscript>
+    <section class="section">
+      <h1>Redline: CAD peer review for engineering students</h1>
+      <p>Post an STL, STEP or PDF drawing. Other students pin comments on the geometry and score it for manufacturability, tolerances, drawing standards and design intent. Redline needs JavaScript to show 3D models.</p>
+    </section>
+  </noscript>
+</main>
+<footer id="foot"></footer>
+<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="oscarkuo" data-description="Support Redline on Buy Me a Coffee" data-message="" data-color="#ff6b1a" data-position="Right" data-x_margin="18" data-y_margin="18"></script>
+</body>
+</html>
