@@ -153,7 +153,7 @@ const STR = {
     vis_unlisted: "僅限連結", vis_unlisted_h: "不會被列出。拿到連結的人可以檢視和留言。",
     f_rules: "這是我做的設計，或我有權分享，而且不是機密。",
     publish: "上傳設計", uploading: "上傳中", post_failed: "無法上傳設計。",
-    p_fdm: "FDM 列印", p_sla: "光固化列印", p_cnc: "CNC 加工", p_sheet: "鈈金",
+    p_fdm: "FDM 列印", p_sla: "光固化列印", p_cnc: "CNC 加工", p_sheet: "鈑金",
     p_casting: "鑄造", p_molding: "射出成形", p_other: "其他",
     mine_title: "我的設計", mine_empty: "你還沒有上傳任何設計。",
     display_name: "顯示名稱", save: "儲存", saved: "已儲存",
