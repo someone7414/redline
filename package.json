@@ -1,0 +1,11 @@
+{
+  "name": "redline",
+  "private": true,
+  "description": "CAD peer review for engineering students. Static site; these packages are copied into vendor/ at build time.",
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "occt-import-js": "0.0.23",
+    "pdfjs-dist": "6.5.438",
+    "three": "0.187.0"
+  }
+}
